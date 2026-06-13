@@ -1,0 +1,16 @@
+{
+  "name": "FixIt — IT Self-Service",
+  "short_name": "FixIt",
+  "description": "Resolve common workplace tech issues with guided step-by-step fixes.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8fa",
+  "theme_color": "#3b6ef5",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
