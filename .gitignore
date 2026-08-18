@@ -13,3 +13,6 @@ __v0_jsx-dev-runtime.ts
 node_modules
 .next/
 .DS_Store
+
+# Carwatch live listing data (personal, not for the repo)
+carwatch/cars.csv
